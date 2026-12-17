@@ -1,0 +1,19 @@
+H1{
+    text-align: center;
+    color: rgb(251, 252, 252);
+}
+body{
+    background-color: black;
+    font-family: myFont;
+    
+}
+p{
+    color: rgb(255, 255, 255);
+}@font-face {
+  font-family: myFont; /* set name */
+  src: url(8bitoperator_jve.ttf); /* url of the font */
+}
+
+p {
+  font-family: myFont; /* use font */
+}
